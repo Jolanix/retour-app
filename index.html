@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Retour à l’app</title>
+<style>:root{color-scheme:light dark}body{font:18px/1.45 system-ui,sans-serif;margin:0;min-height:100vh;display:grid;place-content:center;padding:24px;gap:18px;max-width:30rem;margin-inline:auto;box-sizing:border-box}a{display:block;text-align:center;padding:18px;border-radius:30px;background:CanvasText;color:Canvas;text-decoration:none;font-weight:700}p{margin:0}</style></head>
+<body><h1>C’est accepté</h1><p>Il reste à revenir dans l’app.</p><a id="go" href="#">Ouvrir l’app</a><p>Si rien ne s’ouvre, copie l’adresse de cette page et colle-la dans l’app.</p>
+<script>
+// Static page: nothing is stored or sent. It only hands the bank's answer over to the app on this phone.
+const target = "cheznous://retour" + location.search;
+document.getElementById("go").href = target;
+if (location.search) location.replace(target);
+</script></body></html>
